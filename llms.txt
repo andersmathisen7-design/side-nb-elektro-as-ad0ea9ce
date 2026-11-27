@@ -1,0 +1,14 @@
+# NB Elektro AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Lier
+- E-post: post@nb-elektro.no
+- Telefon: 924 12 707
+
+## Tjenester
+
+- Elektrisk installasjon: Installasjonsarbeid på det elektriske anlegget, utført av elektrikere.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
